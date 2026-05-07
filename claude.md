@@ -37,6 +37,15 @@ gsplat을 import해서 쓰는 실험 코드만 신규 추가합니다.
 
 ## cuboid 관련 설계 참고
 
-- 학습 계획 전체는 `.claude/plans/immutable-leaping-rocket.md` 참고.
+cuboid 관련 작업(질문, 수정, 디버깅 등)을 시작할 때는 먼저 다음 문서를
+**Read 도구로 읽고** 진행하세요:
+
+- **`examples/cuboid/DESIGN.md`** — 전체 설계 문서. Context, 결정 사항,
+  핵심 수식, init 파이프라인, soft vs hard trainer 차이, CLI 인자,
+  검증 방법, v2 메모 등 포함.
+
+요약:
 - 두 종류 trainer (soft/hard) 비교 실험 구조.
-- cuboid.json은 외부 프론트엔드에서 생성. trainer는 파일 경로만 받음.
+- cuboid.json은 외부 프론트엔드에서 생성 (또는 디버그용 region_picker).
+  trainer는 파일 경로만 받음.
+- v1 = AABB(축 정렬 박스). 비-직육면체는 v2.
